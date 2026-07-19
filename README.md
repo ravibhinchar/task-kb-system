@@ -171,8 +171,12 @@ None of the above block any mandatory requirement — they're the natural
 ## Screenshots
 
 See `screenshots/`:
-1. `01_documents_admin.png` — knowledge base + upload (admin view)
-2. `02_semantic_search_results.png` — semantic search ranking
-3. `03_tasks_admin_create_assign.png` — admin task creation/assignment
-4. `04_analytics_dashboard.png` — analytics dashboard
-5. `05_tasks_user_view.png` — user's scoped task view (RBAC — no create form, no Analytics nav item)
+1. `1_Login_Screen.png` — login screen (admin and user flows)
+2. `3_Admin_Dashboard.png` — admin documents / dashboard view
+3. `4_File_Upload.png` — file upload / document import UI
+4. `5_Semantic_search_result.png` — semantic search ranking / results
+5. `6_Analytics_dashboard.png` — analytics dashboard
+6. `7_Tasks_admin_create_design.png` — admin task creation / assignment
+7. `8_Task_User_view.png` — user's scoped task view (RBAC — no create form, no Analytics nav item)
+8. `Search_result.png` — additional search result screenshot
+9. `Semantic_search_result.png` — alternative semantic search screenshot
